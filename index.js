@@ -20,19 +20,19 @@ class _PLAYER {
 
     if (keyWDown) {
       document.getElementById("playerImg").src =
-        "SpriteAndMapSheet/stoppedAshBackward.png";
+        "assests/link-facing-backward.png";
     }
     if (keyADown) {
       document.getElementById("playerImg").src =
-        "SpriteAndMapSheet/stoppedAshLeft.png";
+        "assests/link-facing-forward.png";
     }
     if (keySDown) {
       document.getElementById("playerImg").src =
-        "SpriteAndMapSheet/stoppedAshForward.png";
+        "assests/link-facing-backward.png";
     }
     if (keyDDown) {
       document.getElementById("playerImg").src =
-        "SpriteAndMapSheet/stoppedAshRight.png";
+        "assests/link-facing-forward.png";
     }
   }
 }
