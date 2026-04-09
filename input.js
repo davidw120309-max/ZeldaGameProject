@@ -31,17 +31,23 @@ window.addEventListener("keyup", function (e) {
   if (e.code == "KeyW") {
     player.vyu = 0;
     keyWDown = false;
+    document.getElementById("playerImg").src =
+      "assests/link-facing-backward.png";
   }
   if (e.code == "KeyA") {
     player.vxl = 0;
     keyADown = false;
+    document.getElementById("playerImg").src = "assests/link-facing-left.png";
   }
   if (e.code == "KeyS") {
     player.vyd = 0;
     keySDown = false;
+    document.getElementById("playerImg").src =
+      "assests/link-facing-forward.png";
   }
   if (e.code == "KeyD") {
     player.vxr = 0;
     keyDDown = false;
+    document.getElementById("playerImg").src = "assests/link-facing-right.png";
   }
 });
