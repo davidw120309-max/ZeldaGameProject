@@ -1,11 +1,41 @@
 #gameMap {
-    height: 850px;
-    width: 1525px;
+    height: 900px;
+    width: 1625px;
     position: absolute;
     image-rendering: pixelated;
-    z-index: -2;
+    z-index: -1;
 }
-
+#rock-1 {
+    margin-top: 200px;
+    margin-left: 600px;
+}
+#brick-pile-1 {
+    margin-top: 625px;
+    margin-left: 200px;
+}
+#ruin-house-1 {
+    margin-left: 100px;
+    margin-top: 675px;
+}
+#ruin-1 {
+    margin-left: 250px;
+    margin-top: 700px;
+}
+#mapRoad {
+    margin-top: 450px;
+    height: 50px;
+    width: 1625px;
+}
+#assest-orintaion-below {
+    z-index: 2;
+    image-rendering: pixelated;
+    position: absolute;
+}
+#assest-orintaion-above {
+    z-index: 0;
+    image-rendering: pixelated;
+    position: absolute;
+}
 #playerImg {
     position: absolute;
     left: 0px;
@@ -13,14 +43,5 @@
     width: 47.25px;
     height: 65.25px;
     image-rendering: pixelated;
-    z-index: -1;
-}
-#houseImg {
-    position: absolute;
-    image-rendering: pixelated;
-    height: 500px;
-    width: 500px;
-    margin-left: 100px;
-    margin-top: 100px;
-    z-index: 0;
+    z-index: 1;
 }
